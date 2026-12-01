@@ -17,3 +17,7 @@ __pycache__/
 # ~/.local/state/memory-harvest/.
 .claude/harvest
 .claude/kb-harvest-state.json
+
+# Machine-local Claude Code settings (gortex hooks); left untracked it made
+# fleet-selfpull skip this repo as dirty on latitude (2026-12-01).
+.claude/settings.local.json
